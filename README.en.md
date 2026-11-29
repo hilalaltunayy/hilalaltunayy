@@ -72,7 +72,12 @@ I focus on artificial intelligence, machine learning and computer vision, combin
 
 ## Contribution Snake
 
-The animated contribution grid will appear after the first successful workflow run. [GitHub Actions](https://github.com/hilalaltunayy/hilalaltunayy/actions)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hilalaltunayy/hilalaltunayy/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/hilalaltunayy/hilalaltunayy/output/snake-light.svg" alt="GitHub contributions animated snake" width="100%">
+</picture>
+
+Generated from real GitHub contributions. [GitHub Actions](https://github.com/hilalaltunayy/hilalaltunayy/actions)
 
 [GitHub](https://github.com/hilalaltunayy) · [Portfolio repository](https://github.com/hilalaltunayy/hilal-portfolio)
 
