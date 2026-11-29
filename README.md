@@ -7,10 +7,12 @@
 
 [Türkçe](README.md) · [English](README.en.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <img src="assets/typing-light.svg" alt="Engineering focus areas" width="100%">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=24&amp;duration=2800&amp;pause=900&amp;color=A8D9FA&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=900&amp;height=45&amp;lines=Artificial+Intelligence;Computer+Vision;Machine+Learning;Deep+Learning;Backend+%26+API+Development;Intelligent+Software+Systems;Software+Engineering">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=24&amp;duration=2800&amp;pause=900&amp;color=345C83&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=900&amp;height=45&amp;lines=Artificial+Intelligence;Computer+Vision;Machine+Learning;Deep+Learning;Backend+%26+API+Development;Intelligent+Software+Systems;Software+Engineering" alt="Artificial Intelligence, Computer Vision, Machine Learning, Deep Learning, Backend and API Development, Intelligent Software Systems, Software Engineering" width="900">
+  </picture>
+</p>
 
 </div>
 
